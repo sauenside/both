@@ -1,0 +1,17 @@
+/* Белое поле вокруг кода обязательно: без него камера может его не узнать */
+.qr-card {
+  padding: 10px;
+
+  display: grid;
+
+  justify-self: start;
+
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.qr-link {
+  color: var(--label-2);
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,6 @@
+// Новый ждёт решения, на сайте видны только показанные
+enum ReviewStatus {
+  NEW
+  PUBLISHED
+  HIDDEN
+}

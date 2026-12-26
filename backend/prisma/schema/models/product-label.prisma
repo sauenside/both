@@ -1,0 +1,10 @@
+// Метка на товаре; удалили метку — с товаров она исчезает
+model ProductLabel {
+  productId String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  labelId   String
+  label     Label   @relation(fields: [labelId], references: [id], onDelete: Cascade)
+
+  @@id([productId, labelId])
+  @@index([labelId])
+}

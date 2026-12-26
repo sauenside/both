@@ -1,0 +1,43 @@
+import type { Prisma } from "./generated/client";
+
+export { PrismaModule } from "./prisma.module";
+export { PrismaService } from "./prisma.service";
+export {
+  AttributeType,
+  DiscountType,
+  EmploymentType,
+  MeasurementUnit,
+  MediaType,
+  PictureStatus,
+  ProductType,
+  Prisma,
+  ReviewStatus,
+  SalaryPeriod,
+  type Attribute,
+  type AttributeValue,
+  type Business,
+  type Category,
+  type Component,
+  type Modifier,
+  type Picture,
+  type Post,
+  type Product,
+  type ProductAttribute,
+  type ProductBundleGroup,
+  type ProductBundleOption,
+  type ProductComponent,
+  type ProductLabel,
+  type ProductModifier,
+  type ProductPicture,
+  type ProductRecommendation,
+  type ProductVariant,
+  type ProductVariantValue,
+  type Promotion,
+  type Review,
+  type Settings,
+  type Vacancy,
+} from "./generated/client";
+export { POSITION_ASC, toNextPosition } from "./position";
+export { containsAny, matchesAny } from "./search";
+
+export type DbClient = Prisma.TransactionClient;

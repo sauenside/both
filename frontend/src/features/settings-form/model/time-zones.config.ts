@@ -1,0 +1,20 @@
+// Пояса, которые предлагает форма
+export const TIME_ZONES: { value: string; city: string }[] = [
+  { value: "Asia/Almaty", city: "алматы" },
+  { value: "Asia/Bishkek", city: "бишкек" },
+  { value: "Asia/Tashkent", city: "ташкент" },
+  { value: "Asia/Dushanbe", city: "душанбе" },
+  { value: "Asia/Ashgabat", city: "ашхабад" },
+  { value: "Asia/Baku", city: "баку" },
+  { value: "Asia/Tbilisi", city: "тбилиси" },
+  { value: "Asia/Yerevan", city: "ереван" },
+  { value: "Asia/Dubai", city: "дубай" },
+  { value: "Europe/Istanbul", city: "стамбул" },
+  { value: "Europe/Minsk", city: "минск" },
+  { value: "Europe/Kyiv", city: "киев" },
+  { value: "Europe/Moscow", city: "москва" },
+  { value: "Asia/Yekaterinburg", city: "екатеринбург" },
+  { value: "Asia/Omsk", city: "омск" },
+  { value: "Asia/Novosibirsk", city: "новосибирск" },
+  { value: "Asia/Vladivostok", city: "владивосток" },
+];

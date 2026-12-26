@@ -1,0 +1,10 @@
+import { MediaThumb } from "@/entities/media";
+import type { PromotionListItem } from "@/entities/promotion";
+import { displayName } from "@/shared/lib/localized";
+import { TextCell } from "@/shared/ui/primitives/text-cell";
+
+export const NameCell = ({ promotion }: { promotion: PromotionListItem }) => (
+  <TextCell strong media={<MediaThumb media={promotion.picture} />}>
+    {displayName(promotion)}
+  </TextCell>
+);

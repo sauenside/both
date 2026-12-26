@@ -1,0 +1,14 @@
+// Настройки сайта: одна строка с постоянным id
+model Settings {
+  id             Int      @id @default(1)
+
+  // Языки витрины: только они видны в переключателе
+  enabledLocales Locale[] @default([kk, ru, en])
+  // Язык, на котором сайт открывается; всегда среди включённых
+  defaultLocale  Locale   @default(ru)
+
+  // По этому времени товары доступны «с 08:00 до 11:00»
+  timeZone       String   @default("Asia/Almaty")
+
+  updatedAt      DateTime @updatedAt @db.Timestamptz(6)
+}

@@ -1,0 +1,34 @@
+/* Расстояния на странице держатся только на gap */
+.board {
+  display: grid;
+  gap: 30px;
+
+  grid-template-columns: minmax(0px, 1fr);
+}
+
+/* Название и ряд под ним */
+.board-part {
+  display: grid;
+  gap: 15px;
+
+  grid-template-columns: minmax(0px, 1fr);
+}
+
+.board-part-title {
+  color: var(--label-2);
+  font-weight: 500;
+}
+
+/* Ряд листается вбок и обрезает всё за своим краем, поэтому рамки элементов внутри него рисуются внутрь */
+.board-strip {
+  display: grid;
+  gap: 10px;
+
+  grid-auto-flow: column;
+  align-items: start;
+  justify-content: start;
+
+  overflow-x: auto;
+
+  position: relative;
+}

@@ -1,0 +1,5 @@
+// SIMPLE: обычный товар, BUNDLE: набор из других товаров
+enum ProductType {
+  SIMPLE
+  BUNDLE
+}
